@@ -6,7 +6,7 @@ Please note:
 ## Author: Don Murdoch, GSE, MBA, CISSP + 14
 
 ### 3. Six Steps of Incident Response
-* Table 1 Step One: Preparation; 6th row "Jump bag contents", 2nd row on Page 7, 4 sentence
+* Table 1 Step One: Preparation "Jump bag contents"; located on 2nd row on Page 7, 4th sentence
      "Common <B>and</B> tools (and a Leatherman!)"
 * Remove first "and" so 4th sentence reads "Common tools (and a Leatherman!)"
 
