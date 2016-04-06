@@ -1,8 +1,13 @@
-Welcome to the security-errata wiki!
+Welcome to the security-errata wiki! 
+Please note:  
 
 # April 2016
 ## Blue Team Handbook:Incident Response Edition Version 2.0 (placeholder)
 ## Author: Don Murdoch, GSE, MBA, CISSP + 14
+### 3. Six Steps of Incident Response
+* Table 1 Step One: Preparation; 6th row "Jump bag contents", 2nd row on Page 7, 4 sentence
+     "Common <B>and</B> tools (and a Leatherman!)"
+* Remove first "and" so 4th sentence reads "Common tools (and a Leatherman!)"
 ### 37. Password Assessment
 * 2nd Paragraph, Page 119 reads
      "... Ideally, you would want the percentage of "easy to guess" passwords to decrease, the time required to crack elevated accounts to <B>decrease</B> and become computationally non feasible."
